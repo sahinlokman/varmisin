@@ -1,0 +1,86 @@
+/* English Localization */
+"new_game" = "NEW GAME";
+"settings" = "SETTINGS";
+"about" = "ABOUT";
+"exit" = "EXIT";
+"language" = "LANGUAGE";
+"sound_effects" = "Sound Effects";
+"background_music" = "Background Music";
+"back" = "BACK";
+"yes" = "YES";
+"no" = "NO";
+"on" = "ON";
+"off" = "OFF";
+"restart" = "PLAY AGAIN";
+"share" = "SHARE 📤";
+"themes" = "THEMES";
+"theme_selection" = "THEME SELECTION";
+"select_theme" = "Select game theme";
+"theme_classic" = "Classic";
+"theme_dark" = "Dark";
+"theme_blue" = "Ocean Blue";
+"theme_green" = "Forest Green";
+"theme_purple" = "Royal Purple";
+"theme_red" = "Fire Red";
+"theme_gold" = "Golden Luxury";
+"theme_ocean" = "Deep Ocean";
+
+"game_title" = "DEAL OR";
+"game_subtitle" = "NO DEAL";
+"her_halukarda" = "DEAL OR";
+"varim" = "DEAL";
+"kutun" = "YOUR BOX";
+"welcome_message" = "Welcome to Deal or No Deal. First, choose";
+"select_box_message" = "a box from above.";
+"your_box" = "Box %d is yours! Now open the other boxes.";
+"round_info" = "ROUND %d: Open %d boxes";
+"round_info_2" = "You must open %d boxes this round.";
+"remaining_boxes" = "Remaining: %d boxes";
+"select_your_box" = "Select your box (1-26)";
+
+"hud_round_title" = "Round Status";
+"hud_round_detail" = "Total %d rounds";
+"hud_progress_title" = "Round Progress";
+"hud_progress_remaining" = "%d boxes left";
+"hud_progress_waiting" = "Round not started";
+"hud_bank_title" = "Bank Offer";
+"hud_bank_waiting" = "Awaiting call";
+"hud_bank_last" = "Last offer";
+
+"bank_offer" = "BANK OFFER";
+"accept_offer" = "Do you accept?";
+"varim_button" = "DEAL ✓";
+"yokum_button" = "NO DEAL ✗";
+
+"final_decision" = "FINAL DECISION!";
+"swap_question" = "Do you want to swap\nyour box with the other one?";
+"swap_button" = "SWAP";
+"dont_swap_button" = "KEEP";
+
+"box_opening" = "BOX %d";
+"inside" = "INSIDE...";
+"your_box_opening" = "YOUR BOX IS OPENING...";
+
+"game_over" = "GAME OVER!";
+"bank_accepted" = "You accepted the bank offer";
+"box_opened" = "You opened your own box";
+"your_winnings" = "YOUR WINNINGS";
+"box_value" = "In your box: %@";
+
+"boxes_swapping" = "Boxes are swapping...";
+"boxes_swapped" = "Two boxes are swapping places...";
+"new_box" = "Your new box is opening!";
+"new_box_info" = "Now box %d is yours!";
+
+"exit_confirmation" = "Are you sure you want to\nexit the game?";
+
+"about_title" = "ABOUT";
+"game_name" = "Deal or No Deal?";
+"version" = "Version 1.0";
+"game_description" = "Mobile version of the popular TV show.\nOpen boxes, evaluate bank offers\nand win the big prize!";
+"developer" = "Developer: Game Studio";
+"copyright" = "© 2024 All rights reserved";
+"yes" = "YES";
+"no" = "NO";
+"on" = "ON";
+"off" = "OFF";

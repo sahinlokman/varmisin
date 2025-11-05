@@ -1,0 +1,77 @@
+/* Turkish Localization */
+"new_game" = "YENİ OYUN";
+"settings" = "AYARLAR";
+"about" = "HAKKINDA";
+"exit" = "ÇIKIŞ";
+"language" = "DİL";
+"sound_effects" = "Ses Efektleri";
+"background_music" = "Arka Plan Müziği";
+"back" = "GERİ";
+"yes" = "EVET";
+"no" = "HAYIR";
+"on" = "AÇIK";
+"off" = "KAPALI";
+"restart" = "YENİDEN OYNA";
+"share" = "PAYLAŞ 📤";
+"themes" = "TEMLAR";
+"theme_selection" = "TEMA SEÇİMİ";
+"select_theme" = "Oyun temasını seçin";
+"theme_classic" = "Klasik";
+"theme_dark" = "Karanlık";
+"theme_blue" = "Okyanus Mavisi";
+"theme_green" = "Orman Yeşili";
+"theme_purple" = "Kraliyet Moru";
+"theme_red" = "Ateş Kırmızısı";
+"theme_gold" = "Altın Lüks";
+"theme_ocean" = "Derin Okyanus";
+
+"game_title" = "VAR MISIN?";
+"game_subtitle" = "YOK MUSUN?";
+"her_halukarda" = "HER HALÜKARDA";
+"varim" = "VARIM";
+"kutun" = "KUTUN";
+"welcome_message" = "Her Halükarda Varım'a Hoşgeldiniz. Öncelikle kendinize";
+"select_box_message" = "yukarıdan bir kutu seçin.";
+"your_box" = "%d numaralı kutu senin! Şimdi diğer kutuları aç.";
+"round_info" = "TUR %d: %d kutu aç";
+"round_info_2" = "Bu turda %d kutu açmalısınız.";
+"remaining_boxes" = "Kalan: %d kutu";
+"select_your_box" = "Kendi kutunu seç (1-26)";
+
+"bank_offer" = "BANKA TEKLİFİ";
+"accept_offer" = "Kabul ediyor musun?";
+"varim_button" = "VARIM ✓";
+"yokum_button" = "YOKUM ✗";
+
+"final_decision" = "SON KARAR!";
+"swap_question" = "Kutunu diğeriyle\ndeğiştirmek ister misin?";
+"swap_button" = "DEĞİŞTİR";
+"dont_swap_button" = "DEĞİŞTİRME";
+
+"box_opening" = "%d NUMARALI KUTU";
+"inside" = "İÇİNDE...";
+"your_box_opening" = "KUTUN AÇILIYOR...";
+
+"game_over" = "OYUN BİTTİ!";
+"bank_accepted" = "Banka teklifini kabul ettin";
+"box_opened" = "Kendi kutunu açtın";
+"your_winnings" = "KAZANCIN";
+"box_value" = "Kutundaki: %@";
+
+"boxes_swapping" = "Kutular değiştiriliyor...";
+"boxes_swapped" = "İki kutu yer değiştiriyor...";
+"new_box" = "Yeni kutun açılıyor!";
+"new_box_info" = "Şimdi %d numaralı kutu senin!";
+
+"exit_confirmation" = "Oyundan çıkmak istediğinizden\nemin misiniz?";
+
+"about_title" = "HAKKINDA";
+"game_name" = "Var Mısın? Yok Musun?";
+"version" = "Versiyon 1.0";
+"game_description" = "Popüler TV şovunun mobil versiyonu.\nKutuları aç, banka tekliflerini değerlendir\nve büyük ödülü kazan!";
+"developer" = "Geliştirici: Game Studio";
+"copyright" = "© 2024 Tüm hakları saklıdır";
+"yes" = "EVET";
+"no" = "HAYIR";
+"on" = "AÇIK";
+"off" = "KAPALI";
